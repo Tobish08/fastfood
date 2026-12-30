@@ -1,3 +1,7 @@
 .main{
     background-image: url("assets/fast-food-logo-design-vector_18099-221-removebg-preview\ 1.png");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 500px;
 }
